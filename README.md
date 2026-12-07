@@ -14,10 +14,12 @@ that people can inspect and try.
 | --- | --- | --- |
 | [BESS Dispatch Lab](https://github.com/Matt1919/bess-dispatch-lab) | **v0.3:** multi-year evaluation on Australian electricity prices, comparing DQN, forecast-driven optimization and rule-based dispatch; battery lifetime-cost scenarios. | Examine robustness, downside risk and the assumptions behind economic results. |
 | [BESS DQN Lab](https://github.com/Matt1919/bess-dqn-lab) | Reproducible 3-step Double DQN with retained multi-seed results, a local training workflow and an [interactive browser demo](https://matt1919.github.io/bess-dqn-lab/). | Extend evaluation while keeping training, inference and comparisons reproducible. |
-| AI Guitar Transcription — in development | Local proof of concept: guitar extraction, false-positive filtering, editable note events and MIDI export. Two rounds of controlled audio experiments completed. | Beat/chord analysis, C/G chord shapes, capo selection and beginner-friendly fingering. |
+| [AI Guitar Transcription PoC](https://github.com/Matt1919/guitar-transcription-poc) | **v0.1:** published [interactive demo](https://matt1919.github.io/guitar-transcription-poc/) with guitar extraction, recoverable false-note filtering, note editing and MIDI export. Clean-install inference verified; sample attribution and failure cases included. | Beat/chord analysis, C/G chord shapes, capo selection and beginner-friendly fingering. |
 
 The guitar project currently produces editable notes and MIDI. Beginner-friendly
-tablature generation is the next milestone. Its public demo is being prepared.
+tablature generation is the next milestone. The public demo lets you compare
+audio stems, edit notes and try a known weak-guitar failure case. AI inference
+runs locally; the website uses precomputed sample outputs.
 
 ## Research interests
 
